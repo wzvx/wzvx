@@ -4,6 +4,7 @@ Backend / big data developer based in Shenzhen, China. I mostly work with ~~**Ja
 
 ### A few things I've built
 
+- **[dsh-context-mode](https://github.com/wzvx/dsh-context-mode)** — keeps large tool output out of the DSH context with code-mode execution and a searchable index.
 - **[dsh-aliyun-ops](https://github.com/wzvx/dsh-aliyun-ops)** — natural-language Alibaba Cloud ops for DSH.
 - **[dsh-market-dog](https://github.com/wzvx/dsh-market-dog)** — find the DSH plugin you want with one sentence.
 - **[dsh-one-pack](https://github.com/wzvx/dsh-one-pack)** — sync DSH plugins, settings, skills and sessions across machines via GitHub
